@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist-electron/
+dist-renderer/
+dist-package/
+*.blockmap
+
+# Local binaries (supply locally in bin/ before packaging)
+bin/*.exe
+
+# Local databases & test artifacts
+test_downloads/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+test_yt.json
+
+# Logs & environment
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
